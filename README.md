@@ -1,7 +1,7 @@
 # minsky
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20021747.svg)](https://doi.org/10.5281/zenodo.20021747)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 A stateful, multi-CLI adversarial-audit harness for research artifacts.
 
@@ -100,7 +100,7 @@ deployment. Passages naming its research-log or reporting integrations are marke
 
 ## License
 
-MIT; see `LICENSE`.
+[MITNC-1.0](LICENSE)
 
 ## Citation
 

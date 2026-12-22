@@ -17,4 +17,4 @@ identifiers:
     value: "10.5281/zenodo.23377369"
     description: "Version DOI of v2.1.1"
 repository-code: "https://github.com/maskull42/minsky"
-license: MIT
+license-url: "https://github.com/maskull42/minsky/blob/main/LICENSE"
